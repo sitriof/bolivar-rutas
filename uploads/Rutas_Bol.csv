@@ -1,0 +1,90 @@
+Municipio_origen,Municipio_destino,Distancia_km,Tiempo_min
+Cartagena de Indias,Turbaco,10.9,30.0
+Cartagena de Indias,Turbana,21.4,37.0
+Cartagena de Indias,Santa Rosa,15.6,34.0
+Cartagena de Indias,Clemencia,29.8,49.0
+Turbaco,Arjona,13.3,17.0
+Arjona,Mahates,35.3,47.0
+Arjona,Maria La Baja,43.5,56.0
+Clemencia,Santa Rosa,25.4,34.0
+Clemencia,Santa Catalina,5.9,8.0
+Santa Rosa,Villanueva,12.0,20.0
+Santa Catalina,Villanueva,42.7,57.0
+Santa Catalina,San Estanislao,56.1,73.0
+Santa Rosa,Turbaco,24.1,37.0
+Turbaco,Villanueva,25.0,41.0
+Turbaco,Clemencia,36.2,49.0
+Arjona,Turbana,18.5,25.0
+Turbana ,Maria La Baja,57.0,67.0
+Turbana,Turbaco,10.9,22.0
+Mahates,Soplaviento,20.7,27.0
+Mahates,Arroyohondo,21.7,27.0
+Mahates,San Juan Nepomuceno,47.8,58.0
+Mahates,Maria La Baja,38.4,49.0
+Mahates ,El Guamo,58.9,75.0
+Arroyohondo,El Guamo,38.1,63.0
+Calamar,Arroyohondo,15.6,20.0
+Calamar ,San Estanislao,37.9,47.0
+Calamar,Santa Catalina,105.0,122.0
+Calamar,El Guamo,87.0,105.0
+María La Baja ,San Juan Nepomuceno,62.4,69.0
+María La Baja,Magangué,197.0,192.0
+María La Baja,El Guamo,73.4,81.0
+San Estanislao,Soplaviento,1.5,4.0
+San Estanislao,Villanueva,17.0,24.0
+San Estanislao,Arjona,31.6,48.0
+Arroyohondo,Arjona,56.9,70.0
+San Cristobal,Soplaviento,12.2,17.0
+San Cristobal,Arroyohondo,25.0,41.0
+San Juan Nepomuceno,El Guamo,19.8,33.0
+El Carmen de Bolivar,Zambrano,40.2,64.0
+Zambrano,Córdoba,22.1,29.0
+Córdoba,Magangué,65.9,103.0
+El Carmen de Bolivar,Magangué,105.0,119.0
+Córdoba,El Carmen de Bolivar,69.7,104.0
+Magangué ,Cicuco,22.1,26.0
+Cicuco,Talaigua Nuevo,9.3,13.0
+Magangué ,Achí,234.0,278.0
+Santa Cruz de Mompox ,San Fernando,13.2,16.0
+Talaigua Nuevo,Santa Cruz de Mompox ,38.6,52.0
+San Fernando,Margarita,22.2,27.0
+Magangué,Tiquisio,286.0,369.0
+Hatillo de Loba,Margarita,45.9,59.0
+Barranco de Loba,Tiquisio,87.1,181.0
+San Martin de Loba,Barranco de Loba,9.5,16.0
+Tiquisio ,Achi,65.2,108.0
+Pinillos,Magangué,45.0,120.0
+San Jacinto del Cauca,Montecristo,25.0,50.0
+Montecristo,Achi,47.6,102.0
+Altos del Rosario,Barranco de Loba,27.2,53.0
+Altos del Rosario,San Martin de Loba,28.2,55.0
+Altos del Rosario,Tiquisio,88.8,183.0
+Tiquisio,Norosí,31.3,59.0
+Arenal,Norosí,16.9,33.0
+Santa Rosa del Sur,Simití,18.5,26.0
+Simití,San Pablo,76.9,101.0
+Regidor,Río Viejo,11.5,16.0
+El Peñón,Regidor,47.0,95.0
+Morales,Río Viejo,12.0,25.0
+Morales,Arenal,18.0,40.0
+Santa Rosa del Sur,Morales,55.0,90.0
+Río Viejo,San Martín de Loba,73.8,138.0
+Tiquisio ,Zambrano,347.0,415.0
+Córdoba,Tiquisio,341.0,403.0
+Achí,Córdoba,279.0,317.0
+San Martín de Loba,Norosí,83.5,175.0
+Norosí ,Barranco de Loba,71.5,152.0
+Arenal,Barranco de Loba,85.2,157.0
+San Martín de Loba,Arenal,97.2,179.0
+Altos del Rosario,Arenal,86.9,159.0
+Arenal,Río Viejo,27.7,49.0
+Regidor,Barranco de Loba,73.1,131.0
+Regidor,San Martín de Loba,85.0,154.0
+Río Viejo,Norosí,41.3,73.0
+Río Viejo,Tiquisio,59.9,101.0
+Barranco de Loba,Río Viejo,61.9,116.0
+Magangué,Montecristo,269.0,355.0
+Tiquisio,Montecristo,71.2,140.0
+San Juan Nepomuceno,San Jacinto,15.,20.0
+San Jacinto,El Carmen de Bolivar,14.4,19.0
+Cantagallo,San Pablo,12.0,15.0

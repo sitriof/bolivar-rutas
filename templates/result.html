@@ -1,0 +1,76 @@
+  <!-- DE_LA_BARRERA_ORTEGA_ALDO_ENGELHS_0222010029 -->
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Resultado – {{ algoritmo|capitalize }}</title>
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  
+  <link rel="icon" type="image/x-icon"
+      href="{{ url_for('static', filename='favicon.ico') }}">
+  <style>
+    iframe { border: none; }
+  </style>
+</head>
+<body class="bg-light">
+
+<div class="container py-5">
+  <h1 class="mb-4">Resultado: {{ algoritmo|capitalize }}</h1>
+
+  <!-- Datos principales -->
+  <div class="card mb-4 shadow-sm">
+    <div class="card-body">
+      <h5 class="card-title">{{ origen }} → {{ destino }}</h5>
+
+      {% if resultado.dist_km is defined %}
+        <p class="card-text">
+          Distancia total: <strong>{{ resultado.dist_km }} km</strong>
+        </p>
+      {% elif resultado.max_flow is defined %}
+        <p class="card-text">
+          Flujo máximo: <strong>{{ resultado.max_flow }} u</strong>
+        </p>
+
+        <!-- Botón descarga CSV -->
+        <a href="{{ url_for('static', filename=resultado.csv) }}"
+           class="btn btn-outline-primary btn-sm mb-2">
+           Descargar CSV (capacidades y flujo usado)
+        </a>
+
+        <!-- Leyenda de colores -->
+        <div class="alert alert-secondary py-1">
+        <small>
+            <span style="color:red;font-weight:bold">■</span> saturada&nbsp;&nbsp;
+            <span style="color:steelblue;font-weight:bold">■</span> uso&nbsp;parcial&nbsp;&nbsp;
+            <span style="color:gray;font-weight:bold">■</span> sin&nbsp;flujo
+        </small>
+        </div>
+      {% endif %}
+
+      {% if ruta %}
+        <p class="card-text mb-0">Ruta óptima:</p>
+        <ul class="mb-0">
+          {% for n in ruta %}
+            <li>{{ n }}</li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+    </div>
+  </div>
+
+  <!-- Mapa Folium incrustado -->
+  <iframe src="{{ url_for('static', filename=map_file) }}"
+          width="100%" height="600"></iframe>
+
+  <!-- Botones -->
+  <div class="mt-4">
+    <a href="{{ url_for('select') }}" class="btn btn-secondary me-2">Nuevo cálculo</a>
+    <a href="{{ url_for('index') }}"  class="btn btn-outline-primary">Cargar otro CSV</a>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
